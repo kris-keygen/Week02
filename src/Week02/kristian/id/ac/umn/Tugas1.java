@@ -22,7 +22,7 @@ public class Tugas1 {
                 System.out.println("Bulan April memiliki 30 hari");
                 break;
             case 5:
-                System.out.println("Bulan Mei memiliki 31 hari");
+                System.out.println("Bulan Mei memiliki 31 Hari");
                 break;
             case 6:
                 System.out.println("Bulan Juni memiliki 30 hari");
